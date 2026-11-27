@@ -1,0 +1,16 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Method · Abdul Wahab</title><meta name=description content="How the forecast is made."><script>try{var t=localStorage.getItem("theme");t&&document.documentElement.setAttribute("data-theme",t)}catch{}</script><link rel=stylesheet href=../../css/site.css></head><body><header class=site-header><div class="wrap header-row"><a class=brand href=../../>Abdul Wahab</a><nav class=nav aria-label=Main><a href=../../>Home</a>
+<a href=../../forecast/ aria-current=page>Forecast</a>
+<a href=../../hindcast/>Hindcast</a>
+<a href=../../research/>Research</a>
+<a href=../../publications/>Publications</a>
+<a href=../../cv/>CV</a>
+<a href=../../contact/>Contact</a>
+<button class=theme-toggle type=button aria-label="Switch light/dark theme" onclick=toggleTheme()>◐</button></nav></div></header><script>function toggleTheme(){var e,n=document.documentElement,t=n.getAttribute("data-theme");t||(t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),e=t==="dark"?"light":"dark",n.setAttribute("data-theme",e);try{localStorage.setItem("theme",e)}catch{}document.dispatchEvent(new CustomEvent("themechange",{detail:e}))}</script><main class=wrap><section class=fc><div class=fc-title><div><h1>Method</h1></div><nav class=subnav aria-label="Pages of this forecast"><a href=../../forecast/>Map</a>
+<a href=../../forecast/stations/>Cities</a>
+<a href=../../forecast/verification/>Verification</a>
+<a href=../../forecast/method/ aria-current=page>Method</a></nav></div><article class=prose><p><strong>Model.</strong> WRF-GC (WRF v4.4 coupled online with GEOS-Chem 14 chemistry) on a 27 km grid covering mainland Southeast Asia,
+50 vertical levels, YSU boundary layer, aerosol–radiation feedback on.</p><p><strong>Inputs.</strong> Weather from the NOAA GFS 0.25° forecast. Anthropogenic emissions from CEDS. Fire emissions from FINN v2.5
+(MODIS + VIIRS), with part of the smoke lifted above the boundary layer. Chemical boundary conditions from a global GEOS-Chem
+simulation (planned for the live system: NASA GEOS-CF).</p><p><strong>Products.</strong> Hourly surface PM2.5 for 72 hours, daily means for cities, and the Thai AQI category.</p><p><strong>Limitations.</strong> A 27 km grid cannot resolve single valleys or streets; fire emissions are uncertain and assumed persistent
+over the forecast; the model has known biases (see Verification). Not an official forecast.</p></article></section></main><footer class=site-footer><div class=wrap><p>© 2026 Abdul Wahab · Chulalongkorn University, Bangkok, Thailand</p><p class=muted>Forecasts on this site are an experimental research product, not an official air-quality service.
+Official observations: <a href=https://air4thai.pcd.go.th/ rel=noopener>PCD Air4Thai</a>.</p></div></footer></body></html>

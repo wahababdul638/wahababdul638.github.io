@@ -1,0 +1,18 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Research · Abdul Wahab</title><meta name=description content="Research portfolio and experimental PM2.5 forecasts for Thailand."><script>try{var t=localStorage.getItem("theme");t&&document.documentElement.setAttribute("data-theme",t)}catch{}</script><link rel=stylesheet href=../css/site.css></head><body><header class=site-header><div class="wrap header-row"><a class=brand href=../>Abdul Wahab</a><nav class=nav aria-label=Main><a href=../>Home</a>
+<a href=../forecast/>Forecast</a>
+<a href=../hindcast/>Hindcast</a>
+<a href=../research/ aria-current=page>Research</a>
+<a href=../publications/>Publications</a>
+<a href=../cv/>CV</a>
+<a href=../contact/>Contact</a>
+<button class=theme-toggle type=button aria-label="Switch light/dark theme" onclick=toggleTheme()>◐</button></nav></div></header><script>function toggleTheme(){var e,n=document.documentElement,t=n.getAttribute("data-theme");t||(t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),e=t==="dark"?"light":"dark",n.setAttribute("data-theme",e);try{localStorage.setItem("theme",e)}catch{}document.dispatchEvent(new CustomEvent("themechange",{detail:e}))}</script><main class=wrap><article class=prose><h1>Research</h1><p class=lede>Online-coupled chemistry–meteorology modelling of PM2.5 over Thailand</p><h2 id=thesis-wrf-gc-over-thailand-2021>Thesis: WRF-GC over Thailand, 2021</h2><p>PhD research in <strong>Environmental and Sustainable Engineering</strong> at <strong>Chulalongkorn University</strong>, Bangkok, supervised by <strong>Dr. Win Trivitayanurak</strong>.</p><p><strong>1. A performance baseline for WRF-GC over Thailand.</strong>
+The first evaluation of WRF-GC over Thailand against PCD surface PM2.5, weather stations, radiosondes and CALIPSO,
+compared with a reference GEOS-Chem simulation across contrasting ventilation regimes.
+<em>Hypothesis:</em> online coupling helps most on strongly stagnant days.</p><p><strong>2. Stagnation and secondary organic aerosol in the Bangkok Metropolitan Region.</strong>
+How much of the PM2.5 and SOA enhancement on stagnant days comes from boundary-layer compression versus longer
+precursor residence time — and does stagnation shift the SOA precursor pool from anthropogenic aromatics toward biogenic terpenes?</p><p><strong>3. Aerosol–radiation feedback during stagnation episodes.</strong>
+Paired simulations with and without the feedback show whether aerosols suppress or enhance boundary-layer growth,
+and how much this changes SOA and peak PM2.5.</p><p><strong>4. Wildfire smoke in northern Thailand.</strong>
+Fire emission inventories (GFED, FINN) and smoke injection height control model skill during the burning season:
+switching from GFED to FINN with vertical injection moved the Chiang Mai March bias from about −58 % to −4 %.</p><h2 id=methods-and-tools>Methods and tools</h2><ul><li>WRF-GC (WRF v4.4 + GEOS-Chem 14), GEOS-Chem nested simulations, HEMCO emissions (CEDS, GFED, FINN)</li><li>GFS / ERA5 / GEOS-FP meteorology; WPS, mozbc</li><li>Evaluation against PCD, ISD, radiosondes, CALIPSO, TROPOMI</li><li>Python (xarray, netCDF4, pandas), Linux/MPI computing</li></ul></article></main><footer class=site-footer><div class=wrap><p>© 2026 Abdul Wahab · Chulalongkorn University, Bangkok, Thailand</p><p class=muted>Forecasts on this site are an experimental research product, not an official air-quality service.
+Official observations: <a href=https://air4thai.pcd.go.th/ rel=noopener>PCD Air4Thai</a>.</p></div></footer></body></html>
